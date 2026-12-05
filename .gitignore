@@ -1,0 +1,12 @@
+# 编译产物
+studio
+*.o
+*.out
+a.out
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
