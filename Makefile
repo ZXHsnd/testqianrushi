@@ -1,16 +1,23 @@
 CC      ?= clang
 CFLAGS  ?= -Wall -Wextra -O2
-TARGET   = studio
+SRCDIR   = c
+BINS     = $(SRCDIR)/studio $(SRCDIR)/test
 
-all: $(TARGET)
+all: $(BINS)
 
-$(TARGET): studio.c
-	$(CC) $(CFLAGS) -o $(TARGET) studio.c
+$(SRCDIR)/studio: $(SRCDIR)/studio.c
+	$(CC) $(CFLAGS) -o $@ $<
 
-run: $(TARGET)
-	./$(TARGET)
+$(SRCDIR)/test: $(SRCDIR)/test.c
+	$(CC) $(CFLAGS) -o $@ $<
+
+run: $(SRCDIR)/studio
+	./$(SRCDIR)/studio
+
+run-test: $(SRCDIR)/test
+	./$(SRCDIR)/test
 
 clean:
-	rm -f $(TARGET)
+	rm -f $(BINS)
 
-.PHONY: all run clean
+.PHONY: all run run-test clean

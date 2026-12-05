@@ -1,6 +1,8 @@
 # 编译产物
-studio
+c/studio
 c/test
+studio
+test
 build/
 *.o
 *.out
@@ -12,6 +14,23 @@ a.out
 # 编辑器
 .vscode/
 .idea/
+*.swp
 
 # 本地备份目录（含中文文件名，仅留在本机）
 .backup/
+
+# 嵌入式资料与大文件（应放网盘或单独仓库，不进 git）
+*.pdf
+*.zip
+*.7z
+*.rar
+*.bin
+*.hex
+*.elf
+*.map
+*.lst
+*.o
+Objects/
+Listings/
+Output/
+Drivers/CMSIS/
