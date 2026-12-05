@@ -31,7 +31,7 @@ Hello, world!
 
 ## 日常提交流程
 
-本机已配置好：全局身份、macOS 钥匙串凭据、`main` 上游分支，`git push` 不会再要密码。
+本机已配置好：全局身份、SSH 密钥（`~/.ssh/id_ed25519`，已加入 GitHub 账号）、`main` 上游分支，`git push` 不会再要密码。
 
 ```bash
 cd ~/Desktop/testqianrushi
