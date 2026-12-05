@@ -1,5 +1,7 @@
 # 编译产物
 studio
+c/test
+build/
 *.o
 *.out
 a.out
